@@ -1,6 +1,8 @@
 # Regional topic rotation
 
-The hero rotates up to ten approved topics from `topics.json`. Its first ten entries are based on existing launch stories and coverage areas. Coverage-focus cards are topic introductions, not additional reported articles. Existing story cards and original-source links remain unchanged.
+The hero rotates up to ten approved topics from `topics.json`. Its first ten entries are based on existing launch stories and coverage areas. Coverage-focus cards are topic introductions, not additional reported articles. The stories in The Brief retain their original-source links.
+
+The carousel shares one regional illustration. It displays each topic’s category, title, description and source link rather than the per-topic placeholder images.
 
 ## Editorial control
 
